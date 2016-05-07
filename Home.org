@@ -1,0 +1,40 @@
+Welcome to the StoryTeller wiki!
+
+* Instructions:
+
+	Create story:
+		-add text to the the edittext area under the new story and then the check mark to create a new story. The text is scrubbed to account for sqlite dangerous names, so something like "table" should be acceptable.
+		
+	Load story:
+		-if at least one story has been created, the spinner in the continue story window should show a story's name. Click this area to select the appropriate story then the check mark to load.
+		
+	Delete story:
+		-click the X icon at the upper right of the main header (the brown strip with the story's name).
+		
+	Add 1st Scene:
+		-click the main header to open the scene creation dialog then enter the scene text in the box with the hint saying "add text here" and click "Done" to accept changes or "Cancel"/outside the window to exit the dialog without saving changes.
+		
+	Adding additional scenes:
+		-click the scene below which the new scene will be added, select the "New Scene" button then perform the same steps as described in the previous entry.
+		
+	Edit scene text:
+		-long click the target scene, enter text into the edittext field then click "Done" to accept changes.
+		
+	Edit story name:
+		-long click the main header (where the story's name is located), add text to the edittext field and set changes by clicking "Done".
+		
+	Move scene:
+		-click the target scene to display the scene drop down. Click the appropriate arrow button to move the scene up in the scene heirarchy or down.
+		
+		-when scenes are moved the parent/child relationship with the scene moved over will be swapped, but the target scene's siblings (as seen in its drop down sublist) will maintain their association with the target.
+	
+	Delete scene: 
+		-click the red icon on the upper right hand corner of the scene to delete.
+		
+	Add branch:
+		-click the target scene and in the drop down click the "New Branch" button. Enter the appropriate scene text in the field with the hint "add text here" then select "Done" to commit changes.
+		
+	Select side story:
+		-click the target scene and in the drop down click the desired branch displayed as a green strip.	
+		-from the perspective of a tree structure, this is equivilent to displaying the current story, with the exception of replacing the substory from the target scene, along with its sibling's branch.
+		
